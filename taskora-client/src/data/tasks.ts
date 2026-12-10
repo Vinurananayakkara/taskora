@@ -1,0 +1,88 @@
+import type { Task } from "../types/tasks";
+
+export const initialTasks: Task[] = [
+  {
+    id: "task-1",
+    title: "Finalize landing page design",
+    description: "Complete the homepage layout and responsive design.",
+    status: "TODO",
+    priority: "HIGH",
+    dueDate: "2026-12-12",
+    assignee: {
+      name: "Vinura Nanayakkara",
+      initials: "VN",
+      color: "#D8EEE7",
+    },
+    tags: ["Design", "Website"],
+  },
+  {
+    id: "task-2",
+    title: "Build authentication screens",
+    description: "Create login, registration and forgot password screens.",
+    status: "IN_PROGRESS",
+    priority: "HIGH",
+    dueDate: "2026-12-14",
+    assignee: {
+      name: "Alex Morgan",
+      initials: "AM",
+      color: "#DCE8F7",
+    },
+    tags: ["Frontend", "Authentication"],
+  },
+  {
+    id: "task-3",
+    title: "Create dashboard components",
+    description: "Build reusable dashboard cards and navigation.",
+    status: "IN_PROGRESS",
+    priority: "MEDIUM",
+    dueDate: "2026-12-15",
+    assignee: {
+      name: "Vinura Nanayakkara",
+      initials: "VN",
+      color: "#D8EEE7",
+    },
+    tags: ["React", "Dashboard"],
+  },
+  {
+    id: "task-4",
+    title: "Prepare project documentation",
+    description: "Document project requirements and architecture.",
+    status: "TODO",
+    priority: "LOW",
+    dueDate: "2026-12-18",
+    assignee: {
+      name: "Jamie Kim",
+      initials: "JK",
+      color: "#EEE5F7",
+    },
+    tags: ["Documentation"],
+  },
+  {
+    id: "task-5",
+    title: "Set up project repository",
+    description: "Initialize the repository and configure Git.",
+    status: "DONE",
+    priority: "MEDIUM",
+    dueDate: "2026-12-09",
+    assignee: {
+      name: "Vinura Nanayakkara",
+      initials: "VN",
+      color: "#D8EEE7",
+    },
+    tags: ["Development"],
+  },
+  {
+    id: "task-6",
+    title: "Research competitor products",
+    description: "Review popular project management platforms.",
+    status: "DONE",
+    priority: "LOW",
+    dueDate: "2026-12-08",
+    assignee: {
+      name: "Alex Morgan",
+      initials: "AM",
+      color: "#DCE8F7",
+    },
+    tags: ["Research"],
+  },
+];

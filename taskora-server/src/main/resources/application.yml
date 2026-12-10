@@ -1,0 +1,24 @@
+spring:
+  application:
+    name: taskora-server
+  data:
+    mongodb:
+      uri: ${MONGODB_URI:mongodb://localhost:27017/taskora}
+      database: ${MONGODB_DATABASE:taskora}
+  jackson:
+    default-property-inclusion: non_null
+server:
+  port: ${SERVER_PORT:8080}
+app:
+  client-origin: ${CLIENT_ORIGIN:http://localhost:5173}
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: never
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
