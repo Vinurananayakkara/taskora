@@ -12,7 +12,7 @@ import {
 import { SortableContext, verticalListSortingStrategy } from "@dnd-kit/sortable";
 import type { Task, TaskStatus } from "../../types/tasks";
 import KanbanColumn from "./KanbanColumn";
-import TaskCard from "./TaskCard";
+
 
 interface Props {
   tasks: Task[];
